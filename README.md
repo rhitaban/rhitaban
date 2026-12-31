@@ -62,8 +62,13 @@ I’m a Data Analyst at Business Brio. I build Power BI dashboards, develop APIs
 
 ## Publications
 
-- *Efficient Economic Profit Maximization: Genetic Algorithm Based Approach* — Springer LNNS, 2017
-- *Towards Golden Rule of Capital Accumulation: A Genetic Algorithm Approach* — Springer LNCS, 2017
+### [Efficient economic profit maximization: genetic algorithm based approach](https://link.springer.com/chapter/10.1007/978-981-10-6916-1_29)
+
+[S Chatterjee](https://scholar.google.com/citations?user=L-nh8MkAAAAJ&hl=en&oi=sra), R **Nag**, [N Dey](https://scholar.google.com/citations?user=uZmrRHAAAAAJ&hl=en&oi=sra), [AS Ashour](https://scholar.google.com/citations?user=A8sAO1QAAAAJ&hl=en&oi=sra) - Smart Trends in Systems …, 2017 - Springer
+
+### [Towards Golden rule of capital accumulation: a genetic algorithm approach](https://link.springer.com/chapter/10.1007/978-3-319-59105-6_41)
+
+[S Chatterjee](https://scholar.google.com/citations?user=L-nh8MkAAAAJ&hl=en&oi=sra), R **Nag**, [S Sen](https://scholar.google.com/citations?user=QNqOy8wAAAAJ&hl=en&oi=sra), [A Sarkar](https://scholar.google.com/citations?user=BGtH7wQAAAAJ&hl=en&oi=sra) - IFIP International Conference on …, 2017 - Springer
 
 ## Education and Certifications
 
